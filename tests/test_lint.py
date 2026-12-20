@@ -48,7 +48,7 @@ COMMAND_EXPECTED_PYLINT = f"pylint {PYTHON_DIR}"
 SEMGREP_INCLUDES = " ".join([f"--include {code}" for code in PYTHON_DIR.split(" ")])
 COMMAND_EXPECTED_SEMGREP = f"semgrep scan --error --oss-only --config p/python --metrics off {SEMGREP_INCLUDES}"
 COMMAND_EXPECTED_SEMGREP_BY_ENV = f"semgrep scan --error --oss-only --metrics off {SEMGREP_INCLUDES}"
-# The semgrep extra doesn't install semgrep in Python 3.15 (see pyproject.toml).
+# The semgrep extra doesn't install semgrep in some environments (see pyproject.toml).
 IS_SEMGREP_INSTALLED = shutil.which("semgrep") is not None
 
 
