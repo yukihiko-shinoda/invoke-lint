@@ -3,6 +3,6 @@
 
 __author__ = """Yukihiko Shinoda"""
 __email__ = "yuk.hik.future@gmail.com"
-__version__ = "0.23.0"
+__version__ = "0.24.0"
 
 __all__ = ["dist", "lint", "style", "test"]
